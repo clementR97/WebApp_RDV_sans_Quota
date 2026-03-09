@@ -106,7 +106,7 @@ npx supabase functions deploy sync-google-calendar
 ## Structure du projet
 
 ```
-quentin/
+RDV_SansQuota/
 ├── src/
 │   ├── components/     # Composants React (dont BookingModal)
 │   ├── pages/          # Index, AdminLogin, AdminDashboard, NotFound
